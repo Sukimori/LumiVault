@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Badge Style -->
-<img src="https://img.shields.io/badge/LumiVault-Liquid%20Glass-00d4ff?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0f172a" alt="LumiVault Banner" />
+<img src="https://img.shields.io/badge/LumiVault-Modern%20Looks-00d4ff?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0f172a" alt="LumiVault Banner" />
 
 # 💎 LumiVault
 
@@ -16,7 +16,6 @@
 <a href="LICENSE">
   <img src="https://img.shields.io/badge/License-MIT-3b82f6?style=for-the-badge" alt="MIT License" />
 </a>
-<img src="https://img.shields.io/badge/Status-Offline%20Ready-8b5cf6?style=for-the-badge" alt="Offline Ready" />
 
 <br />
 
