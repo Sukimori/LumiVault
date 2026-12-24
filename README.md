@@ -41,8 +41,6 @@
 
 ## 📂 Project Structure
 
-## 📂 Project Structure
-
 ```text
 LumiVault/
 ├── css/
