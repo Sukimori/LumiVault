@@ -30,11 +30,6 @@
 ## ✨ Features
 
 | Feature | Description |
-| :--- | :--- |
-| 🫧 **Liquid Glass UI** | Modern glassmorphism interface with smooth gradients & clean layout. |
-| ⚡ **Offline Ready** | Runs 100% locally in your browser using LocalStorage—no internet required. |
-| 🌍 **Multi-Language** | Seamless support for Indonesian, English, Korean, and Japanese. |
-| 💱 **Multi-Currency** | Switch effortlessly between **IDR (`Rp`)**, **GBP (`£`)**, **KRW (`₩`)**, and **JPY (`¥`)**. |
 | 🎯 **Savings Tracker** | Create saving goals, track your progress bar, and view transaction history. |
 
 ---
