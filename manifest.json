@@ -1,18 +1,27 @@
 {
+  "id": "lumivault-app",
   "name": "LumiVault",
   "short_name": "LumiVault",
   "description": "Offline-ready Liquid Glass savings tracker web app with multi-language and currency support.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "orientation": "portrait",
+  "categories": ["finance", "productivity"],
   "icons": [
     {
-      "src": "/res/icon.svg",
+      "src": "res/icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "res/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
