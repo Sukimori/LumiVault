@@ -41,12 +41,16 @@
 
 ## 📂 Project Structure
 
+## 📂 Project Structure
+
 ```text
 LumiVault/
 ├── css/
 │   └── style.css      # Liquid Glass styling & responsive layout
 ├── js/
-│   └── app.js         # Core app logic, localization & LocalStorage
+│   ├── app.js         # Core app logic, localization & UI interactions
+│   ├── games.js       # Mini-games & interactive features
+│   └── storage.js     # LocalStorage management & offline data sync
 ├── index.html         # Main entry point
 ├── LICENSE            # MIT License
 └── README.md          # Project documentation
