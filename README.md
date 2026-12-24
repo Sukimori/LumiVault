@@ -29,8 +29,8 @@
 
 ## ✨ Features
 
-| Feature | Description |
-| 🎯 **Savings Tracker** | Create saving goals, track your progress bar, and view transaction history. |
+**Savings Tracker**
+Create saving goals, track your progress bar, and view transaction history.
 
 ---
 
