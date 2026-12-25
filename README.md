@@ -10,7 +10,7 @@
 <br />
 
 <!-- Live Demo & Tech Badges -->
-<a href="https://sukimori.github.io/LumiVault/">
+<a href="https://dmaswinata.github.io/LumiVault/">
   <img src="https://img.shields.io/badge/Live%20Demo-Open%20App-10b981?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" />
 </a>
 <a href="LICENSE">
